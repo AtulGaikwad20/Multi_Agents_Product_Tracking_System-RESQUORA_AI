@@ -1,9 +1,3 @@
-"""Run persistence so searches and reports follow the user across devices.
-
-MySQL (the project's existing database) is the production store. The memory
-store exists for tests and single-process development only and is reported as
-such by /api/config.
-"""
 from __future__ import annotations
 
 import json
