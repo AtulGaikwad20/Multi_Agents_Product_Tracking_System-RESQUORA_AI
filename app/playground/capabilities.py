@@ -1,12 +1,3 @@
-"""Capability-based agent selection.
-
-Each employee agent declares which product areas ("capability tags") its
-platform genuinely sells. The Supervisor classifies a request into tags (any
-product, not a fixed list of products) and only agents whose coverage
-overlaps are activated. These coverage profiles are a *prior*: the agent still
-has to find real evidence on its platform, and reports "not found" when the
-platform turns out not to stock the item.
-"""
 from __future__ import annotations
 
 from dataclasses import dataclass, field
