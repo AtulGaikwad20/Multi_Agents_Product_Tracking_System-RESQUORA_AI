@@ -1,14 +1,3 @@
-"""The Supervisor Agent: the office manager.
-
-Lifecycle of a request
-  understand -> choose agents -> kickoff meeting -> parallel research ->
-  consolidation meeting -> verification -> report + spoken summary.
-
-Follow-ups reuse the work already done: questions are answered from the stored
-report, budget/feature changes re-verify the stored listings without refetching,
-"also check X" only dispatches the extra agents, and a genuinely new product
-starts a linked run (search results are cached, so unchanged queries cost nothing).
-"""
 from __future__ import annotations
 
 import copy
