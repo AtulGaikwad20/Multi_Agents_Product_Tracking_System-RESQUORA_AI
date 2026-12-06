@@ -1,10 +1,3 @@
-"""Turn a spoken/typed request (in any language) into a structured research brief.
-
-With Claude configured the request is understood in any language and mapped
-onto capability tags for *any* product. Without Claude we fall back to
-deterministic English parsing and say so; we never pretend to understand a
-language we cannot.
-"""
 from __future__ import annotations
 
 import re
