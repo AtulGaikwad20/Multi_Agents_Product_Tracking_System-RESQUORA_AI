@@ -1,9 +1,3 @@
-"""Extract product facts from a retailer page's own structured data.
-
-We only read what the page publishes about itself (schema.org JSON-LD, with
-OpenGraph / product meta tags as a fallback). If a field is not present it
-stays None; nothing is guessed.
-"""
 from __future__ import annotations
 
 import json
