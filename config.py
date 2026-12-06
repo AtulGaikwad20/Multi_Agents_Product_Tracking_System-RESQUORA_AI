@@ -68,21 +68,21 @@ class Config:
 
     AI_REPORT_ENABLED = _flag("AI_REPORT_ENABLED", True)
     ANTHROPIC_API_KEY = _text("ANTHROPIC_API_KEY") or None
-    LLM_PROVIDER = _text("LLM_PROVIDER", "anthropic").lower()          # anthropic | openai_compat
+    LLM_PROVIDER = _text("LLM_PROVIDER", "anthropic").lower()          
     LLM_BASE_URL = _text("LLM_BASE_URL")
     LLM_API_KEY = _text("LLM_API_KEY")
     LLM_MODEL = _text("LLM_MODEL")
     ANTHROPIC_MODEL = _text("ANTHROPIC_MODEL", "claude-haiku-4-5-20251001")
 
     # AI Agent Playground
-    SEARCH_PROVIDER = _text("SEARCH_PROVIDER", "serpapi").lower()      # serpapi | serper | zenserp | brave | searxng | google_cse
+    SEARCH_PROVIDER = _text("SEARCH_PROVIDER", "serpapi").lower()      
     SERPER_API_KEY = _text("SERPER_API_KEY")
     BRAVE_API_KEY = _text("BRAVE_API_KEY")
     ZENSERP_API_KEY = _text("ZENSERP_API_KEY")
     SEARXNG_URL = _text("SEARXNG_URL")
     GOOGLE_CSE_API_KEY = _text("GOOGLE_CSE_API_KEY")
     GOOGLE_CSE_ID = _text("GOOGLE_CSE_ID")
-    PLAYGROUND_STORE = _text("PLAYGROUND_STORE", "mysql").lower()      # mysql | memory (dev/tests only)
+    PLAYGROUND_STORE = _text("PLAYGROUND_STORE", "mysql").lower()      
     USER_AGENT = _text("USER_AGENT", "ResquoraResearchBot/1.0 (+set-a-contact-url-in-.env)")
     GEOCODER_URL = _text("GEOCODER_URL", "https://nominatim.openstreetmap.org/reverse")
     DEFAULT_CURRENCY = _text("DEFAULT_CURRENCY", "INR").upper()
