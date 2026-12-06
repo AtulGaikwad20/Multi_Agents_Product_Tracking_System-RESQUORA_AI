@@ -1,4 +1,3 @@
-"""Relevance helpers built on the project's existing title-matching code."""
 from app.services.matching import tokenize
 
 IGNORED: set[str] = {"black", "white", "red", "blue", "green", "yellow", "pink", "grey", "gray", "silver", "gold"}
