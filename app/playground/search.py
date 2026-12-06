@@ -1,8 +1,3 @@
-"""Licensed search access (SerpApi: Google Shopping + Google Web).
-
-There is deliberately no demo/sample mode. If no key is configured, searches
-raise SearchUnavailable and the agents report that honestly.
-"""
 from __future__ import annotations
 
 import logging
