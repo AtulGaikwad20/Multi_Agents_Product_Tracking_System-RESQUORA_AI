@@ -1,5 +1,3 @@
-"""Thin Claude wrapper. Every call degrades to None so callers can fall back
-to deterministic behaviour; the UI is told when the LLM is unavailable."""
 from __future__ import annotations
 
 import json
