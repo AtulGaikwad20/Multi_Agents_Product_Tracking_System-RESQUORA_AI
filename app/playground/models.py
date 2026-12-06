@@ -1,10 +1,3 @@
-"""Shared data models for the AI Agent Playground.
-
-Every product fact carries an Evidence record so the UI, the voice summary and
-the exported reports can always say where a value came from and how far it can
-be trusted. Nothing in this package invents a value: if a fact could not be
-collected it is stored with status UNRETRIEVED and value None.
-"""
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass, field
