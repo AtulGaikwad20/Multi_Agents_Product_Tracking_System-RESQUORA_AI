@@ -1,9 +1,3 @@
-"""Thread-safe run event log, consumed over Server-Sent Events.
-
-Agents run in worker threads and emit events here; the browser (or any other
-client on any device) reads them in order. Events are kept so a client that
-reconnects, or a second device, can replay a run from any sequence number.
-"""
 from __future__ import annotations
 
 import json
