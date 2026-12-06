@@ -1,17 +1,3 @@
-"""Optional, consent-based location context.
-
-Principles implemented here:
-  * Location is never read without an explicit user action in the browser.
-  * It is one-shot (no tracking): the browser asks once, we use the result once.
-  * Raw coordinates are NOT stored. We keep only a place label / city / postal
-    code, with an expiry, in the user's session. The user can delete it any time.
-  * Coordinates are sent to a reverse-geocoding service only if the user ticked
-    the separate consent for that; otherwise they are discarded and the user is
-    asked to type a city or postal code instead.
-  * Manual entry (city / postal code / address area) needs no device permission.
-  * Everything derived from location is an *estimate*. This module never marks
-    anything as retailer-confirmed.
-"""
 from __future__ import annotations
 
 import re
