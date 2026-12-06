@@ -1,17 +1,3 @@
-"""Employee research agents.
-
-Every agent follows the same genuine multi-step workflow on its own platform:
-
-    1 plan queries -> 2 licensed shopping search -> 3 site-scoped web search ->
-    4 rank candidates by relevance -> 5 open product pages (robots-compliant)
-    and read their structured data -> 6 reconcile search data with page data ->
-    7 report what is verified, what is only reported, and what is unavailable.
-
-Agents never invent a listing, price, rating, image or URL. A fact is VERIFIED
-only if it was read from the retailer's own page; if a site blocks automated
-access the agent says so and falls back to what the licensed search API
-reported, labelled as REPORTED.
-"""
 from __future__ import annotations
 
 import hashlib
