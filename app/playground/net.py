@@ -1,16 +1,3 @@
-"""Compliant page fetching.
-
-Rules this module enforces for every outbound page request:
-  * http/https on ports 80/443 only, and never to private, loopback,
-    link-local or otherwise reserved addresses (SSRF protection), re-checked
-    on every redirect hop.
-  * robots.txt is read and obeyed. If a site disallows us, we stop.
-  * We identify ourselves honestly with a User-Agent. We never rotate
-    identities, solve CAPTCHAs or otherwise bypass access controls.
-  * A bot-challenge or access-denied response is reported as "blocked" and
-    the agent falls back to what a licensed search API reported.
-  * Per-host throttling, hard timeouts and response size limits.
-"""
 from __future__ import annotations
 
 import ipaddress
