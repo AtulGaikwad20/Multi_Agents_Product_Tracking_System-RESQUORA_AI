@@ -1,17 +1,3 @@
-"""Supervisor verification: the last line of defence before anything is shown or spoken.
-
-Checks performed, in order (each one is logged and streamed to the playground):
-  1. integrity     - impossible values (price <= 0, rating outside 0-5) are removed
-  2. duplicates    - same page or same title+price on the same platform
-  3. link/domain   - a platform agent's link must belong to that platform
-  4. requirements  - budget, brand, excluded terms, stock; features that cannot be
-                     confirmed are flagged, not silently accepted
-  5. price sanity  - outliers against the same product elsewhere are rechecked at
-                     source and excluded if they cannot be confirmed
-  6. freshness     - old retrievals are flagged
-  7. images        - an image is shown only if it really loads as an image
-  8. ranking       - evidence-weighted score; recommendations explain their basis
-"""
 from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor
