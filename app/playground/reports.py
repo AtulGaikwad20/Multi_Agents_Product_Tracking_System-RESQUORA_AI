@@ -1,8 +1,3 @@
-"""Professional report exports: PDF, HTML, CSV, Markdown, JSON.
-
-All content comes from the stored report; nothing is added or inferred here.
-Images are embedded in the PDF only when the Supervisor verified them.
-"""
 from __future__ import annotations
 
 import csv
