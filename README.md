@@ -5,7 +5,7 @@ double-checks everything they find, and you get a report you can read, hear and 
 
 ## How it works
 
-1. You send a request, for example *"steel almirah under ₹15000"*.
+1. You send a request, for example *"True Wireless Earbuds under ₹5000"*.
 2. The **Supervisor** works out what the product is and picks only the agents whose shops sell it.
 3. The agents research **at the same time** (Amazon, Flipkart, Myntra, and so on).
 4. The Supervisor **verifies** the results: prices, links, images and your budget.
